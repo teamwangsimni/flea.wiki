@@ -3,8 +3,9 @@
 
 
 ## 목차
-[실행 시나리오](https://github.com/teamwangsimni/flea/wiki/실행_시나리오)  
+[실행 시나리오](https://github.com/teamwangsimni/flea/wiki/실행-시나리오)  
 [요구사항](https://github.com/teamwangsimni/flea/wiki/요구사항)  
+[하드웨어 구성](https://github.com/teamwangsimni/flea/wiki/하드웨어-구성)
 [소프트웨어 설계](https://github.com/teamwangsimni/flea/wiki/설계:소프트웨어)  
 [하드웨어 설계](https://github.com/teamwangsimni/flea/wiki/설계:하드웨어)  
 
