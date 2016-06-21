@@ -3,8 +3,10 @@
 
 
 ## 목차
-[소프트웨어 설계](https://github.com/teamwangsimni/flea/wiki/%EC%84%A4%EA%B3%84:%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4)  
-[하드웨어 설계](https://github.com/teamwangsimni/flea/wiki/%EC%84%A4%EA%B3%84:하드웨어)
+[실행 시나리오](https://github.com/teamwangsimni/flea/wiki/실행_시나리오)  
+[요구사항](https://github.com/teamwangsimni/flea/wiki/요구사항)  
+[소프트웨어 설계](https://github.com/teamwangsimni/flea/wiki/설계:소프트웨어)  
+[하드웨어 설계](https://github.com/teamwangsimni/flea/wiki/설계:하드웨어)  
 
 #### 페이지 작성 시 주의사항
 * *프로젝트와 직접적으로 관련된 위키*:  
